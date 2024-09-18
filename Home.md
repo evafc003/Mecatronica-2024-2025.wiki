@@ -26,3 +26,5 @@ Después, para inkscape, lo que hice fue abrir el programa y "tontear" con él, 
 
 En la clase dedicada a la L4, lo que hicimos fue profundizar más en el uso de inkscape, más allá de lo que vimos en la anterior clase. Para interiorizar el uso de esta potente herramienta, lo que hice fue simplemente seguir los ejemplos que el profesor hacía en clase, lo que nos dejó con los retos de 1 al 5 resueltos.
 
+Después, por mi cuenta, hice los retos del 6 al 8. Puedes ver mi solución a estos ejercicios y los ejemplos de clase en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape/tutorial_inkscape)
+
