@@ -12,14 +12,14 @@ Para la L1, que enseña a usar github desde vscode, lo que hice fue simplemente 
 
 ## L2
 
-En la L2, lo que se enseña es a usar el markdown y la propia wiki, por tanto, ¡todos los días que actualice esta wiki lo estaré practicando!
+En la L2, lo que se enseña es a usar el **markdown** y la propia wiki, por tanto, ¡todos los días que actualice esta wiki lo estaré practicando!
 
 ## L3
 
 A diferencia de las lecciones anteriores, esta lección L3 no es introductoria, por lo que sí que es necesario trabajar más.
 
-Lo que vimos en esta lección es el uso de las imágenes vectoriales, aprendiendo a usar svg para crear nuestras imágenes e inkscape con el mismo propósito. Para practicar, lo que hice fue copiar los ejemplos de svg, y, después, editarlos para experimentar por mí misma los resultados de cambiar los diferentes parámetros. Todos estos ejemplos los puedes encontrar [aquí](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/svg).
+Lo que vimos en esta lección es el uso de las **imágenes vectoriales**, aprendiendo a usar **svg** para crear nuestras imágenes e **inkscape** con el mismo propósito. Para practicar, lo que hice fue copiar los ejemplos de svg, y, después, editarlos para experimentar por mí misma los resultados de cambiar los diferentes parámetros. Todos estos ejemplos los puedes encontrar [aquí](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/svg).
 
-Después, para inkscape, lo que hice fue abrir el programa y tontear con él, hasta llegar al resultado que encontrarás en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape), también hay un vídeo que muestra el proceso completo.
+Después, para inkscape, lo que hice fue abrir el programa y "tontear" con él, hasta llegar al resultado que encontrarás en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape), también hay un vídeo que muestra el proceso completo.
 
  
