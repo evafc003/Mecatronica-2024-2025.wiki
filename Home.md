@@ -28,7 +28,7 @@ En la clase dedicada a la L4, lo que hicimos fue profundizar más en el uso de i
 
 Después, por mi cuenta, hice los retos del 6 al 8. Puedes ver mi solución a estos ejercicios y los ejemplos de clase en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape/tutorial_inkscape).
 
-NOTA: LA WIKI HA CAMBIADO DESDE QUE ACTUACLICÉ ESTA BITÁCORA, POR LO QUE LOS EJERCICIOS SON DIFERENTES
+NOTA: LA WIKI HA CAMBIADO DESDE QUE ACTUALICÉ ESTA BITÁCORA, POR LO QUE LOS EJERCICIOS SON DIFERENTES
 
 # Usando técnicas de diseño 2D: L5
 
