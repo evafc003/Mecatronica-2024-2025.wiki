@@ -79,6 +79,25 @@ En estas 2 sesiones, cómo dice el título, lo que se hizo fue aprender a modela
 Decidí unirlas en esta bitácora debido a que van muy de la mano y son cortas, ya que, para repasar, hice algunos ejemplos de la wiki de la asignatura y algunos de los retos de las sesiones L6 y L7(se pueden ver en estos enlaces [L6](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Dise%C3%B1o%203D) [L7](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Croquis)).
 
 ### ALGUNOS EJEMPLOS DE MI TRABAJO
+#### Reto 2 Sesión 6:
+![image](https://github.com/user-attachments/assets/03c8616e-0bf5-4005-8baf-9b85e46f50fa)
+
+#### Reto 3 Sesión 6:
+![image](https://github.com/user-attachments/assets/60183086-3863-4031-b421-5ec2cdd2f058)
+
+#### Reto 6 Sesión 6:
+![image](https://github.com/user-attachments/assets/263524fd-2089-408f-bc86-34ed50d141c3)
+
+#### Reto 1 Sesión 7:
+![reto_1_moneda_corazon](https://github.com/user-attachments/assets/7391ac5b-5bdc-4e0a-a3d1-2f24f2b26d91)
+
+![image](https://github.com/user-attachments/assets/e13f675a-5059-4a69-b223-bbc6dce44bee)
+
+#### Reto 2 Sesión 7:
+![image](https://github.com/user-attachments/assets/36d5bc2a-9bd9-45dd-88e4-35a896a005b0)
+
+#### Reto 5 Sesión 7:
+![image](https://github.com/user-attachments/assets/4c9d0653-8989-4fde-b954-fdfbe540787c)
 
 
 # Dibujo técnico con FreeCad: L8 y L9
