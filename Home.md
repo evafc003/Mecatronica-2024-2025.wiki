@@ -23,6 +23,10 @@ Lo que vimos en esta lección es el uso de las **imágenes vectoriales**, aprend
 Después, para inkscape, lo que hice fue abrir el programa y "tontear" con él, hasta llegar al resultado que encontrarás en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape), también hay un vídeo que muestra el proceso completo.
 
 ### ALGUNOS EJEMPLOS DE MI TRABAJO
+#### Una animación
+![animacion_cambiada](https://github.com/user-attachments/assets/4d68b2e2-65cb-42e8-b044-facf8a7cd9d3)
+
+
 
 # Aprendiendo a usar inkscape: L4
 
