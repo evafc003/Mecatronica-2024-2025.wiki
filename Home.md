@@ -26,6 +26,11 @@ Después, para inkscape, lo que hice fue abrir el programa y "tontear" con él, 
 #### Una animación
 ![animacion_cambiada](https://github.com/user-attachments/assets/4d68b2e2-65cb-42e8-b044-facf8a7cd9d3)
 
+#### Una figura extraña hecha con líneas
+![multilinea_cambiada](https://github.com/user-attachments/assets/70d290b4-5fa7-4455-a7d8-b7e684ca1321)
+
+#### Un texto
+![texto_cambiado](https://github.com/user-attachments/assets/f2f41da0-1855-4c0c-9ecd-ad261ecc9f87)
 
 
 # Aprendiendo a usar inkscape: L4
@@ -37,12 +42,36 @@ Después, por mi cuenta, hice los retos del 6 al 8. Puedes ver mi solución a es
 NOTA: LA WIKI HA CAMBIADO DESDE QUE ACTUALICÉ ESTA BITÁCORA, POR LO QUE LOS EJERCICIOS SON DIFERENTES
 
 ### ALGUNOS EJEMPLOS DE MI TRABAJO
+#### Reto 1:
+![reto_1](https://github.com/user-attachments/assets/abb890c6-9382-474d-a745-8dd612a08184)
+
+#### Reto 3:
+![reto_3](https://github.com/user-attachments/assets/630d9239-f319-4903-bf2d-8423af6d0813)
+
+### Retos 6 y 7
+![reto_6_y_7](https://github.com/user-attachments/assets/fe7ad3ec-bf28-4857-9f07-c241f73c5556)
+
+#### Reto 8
+![reto_8](https://github.com/user-attachments/assets/617c8183-6113-40c9-a43f-1359d8d0f1c1)
+
 
 # Usando técnicas de diseño 2D: L5
 
 En este día de clase, vimos los que faltaba de la sesión anterior y vimos las técnicas de diseño que inkscape nos proporciona. Para practicar ,seguí los ejemplos de clase (no todos porque ya contaron cosas que sabía hacer por los retos que hice anteriormente (retos 1 y 2 de esta sesión)), y, después, hice los retos que me faltaban, del 3 al 5 (el 6 no lo hice porque la herramienta de calcado ya la había practicado antes). Se puede ver todo mi trabajo en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape/tecnicas_de_dise%C3%B1o_2D).
 
 ### ALGUNOS EJEMPLOS DE MI TRABAJO
+#### Reto 1:
+![reto_1](https://github.com/user-attachments/assets/54980778-7336-4b71-8417-a32bfecf7438)
+
+#### Reto 2:
+![reto_2](https://github.com/user-attachments/assets/f1985888-5009-41ae-85dc-d33227ff9c0a)
+
+#### Reto 5:
+![reto_5](https://github.com/user-attachments/assets/fc1760a2-7e0f-4d3c-b0f6-ed6d906faa7b)
+
+#### Prueba de calcado: Doraemon:
+![doraemon_calcado_para_prueba_de_calcado](https://github.com/user-attachments/assets/952b4a61-04a9-4983-a3f6-ff97b95da307)
+
 
 # Modelando en 3D con FreeCad: L6 y L7
 
@@ -50,6 +79,7 @@ En estas 2 sesiones, cómo dice el título, lo que se hizo fue aprender a modela
 Decidí unirlas en esta bitácora debido a que van muy de la mano y son cortas, ya que, para repasar, hice algunos ejemplos de la wiki de la asignatura y algunos de los retos de las sesiones L6 y L7(se pueden ver en estos enlaces [L6](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Dise%C3%B1o%203D) [L7](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Croquis)).
 
 ### ALGUNOS EJEMPLOS DE MI TRABAJO
+
 
 # Dibujo técnico con FreeCad: L8 y L9
 
