@@ -22,6 +22,8 @@ Lo que vimos en esta lección es el uso de las **imágenes vectoriales**, aprend
 
 Después, para inkscape, lo que hice fue abrir el programa y "tontear" con él, hasta llegar al resultado que encontrarás en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape), también hay un vídeo que muestra el proceso completo.
 
+## ALGUNOS EJEMPLOS DE MI TRABAJO
+
 # Aprendiendo a usar inkscape: L4
 
 En la clase dedicada a la L4, lo que hicimos fue profundizar más en el uso de inkscape, más allá de lo que vimos en la anterior clase. Para interiorizar el uso de esta potente herramienta, lo que hice fue simplemente seguir los ejemplos que el profesor hacía en clase, lo que nos dejó con los retos de 1 al 5 resueltos.
@@ -30,14 +32,20 @@ Después, por mi cuenta, hice los retos del 6 al 8. Puedes ver mi solución a es
 
 NOTA: LA WIKI HA CAMBIADO DESDE QUE ACTUALICÉ ESTA BITÁCORA, POR LO QUE LOS EJERCICIOS SON DIFERENTES
 
+## ALGUNOS EJEMPLOS DE MI TRABAJO
+
 # Usando técnicas de diseño 2D: L5
 
 En este día de clase, vimos los que faltaba de la sesión anterior y vimos las técnicas de diseño que inkscape nos proporciona. Para practicar ,seguí los ejemplos de clase (no todos porque ya contaron cosas que sabía hacer por los retos que hice anteriormente (retos 1 y 2 de esta sesión)), y, después, hice los retos que me faltaban, del 3 al 5 (el 6 no lo hice porque la herramienta de calcado ya la había practicado antes). Se puede ver todo mi trabajo en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/inkscape/tecnicas_de_dise%C3%B1o_2D).
+
+## ALGUNOS EJEMPLOS DE MI TRABAJO
 
 # Modelando en 3D con FreeCad: L6 y L7
 
 En estas 2 sesiones, cómo dice el título, lo que se hizo fue aprender a modelar en 3D usando geometría constructiva (L6) y Croquis(L7).
 Decidí unirlas en esta bitácora debido a que van muy de la mano y son cortas, ya que, para repasar, hice algunos ejemplos de la wiki de la asignatura y algunos de los retos de las sesiones L6 y L7(se pueden ver en estos enlaces [L6](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Dise%C3%B1o%203D) [L7](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Croquis)).
+
+## ALGUNOS EJEMPLOS DE MI TRABAJO
 
 # Dibujo técnico con FreeCad: L8 y L9
 
