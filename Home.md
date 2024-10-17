@@ -113,5 +113,5 @@ Para esta sesión, lo que hice fue seguir el ejemplo en clase y los retos de la 
 # Garras y Pinzas: L10 y L11
 Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. Para practicar hice lo siguiente:
 
-#### 
-####
+#### Reto 1 (L10):
+#### Pinza simétrica inventada (L11):
