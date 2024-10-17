@@ -101,5 +101,17 @@ Decidí unirlas en esta bitácora debido a que van muy de la mano y son cortas, 
 
 
 # Dibujo técnico con FreeCad: L8 y L9
+## L8: Planos
+En esta sesión, aprendimos a hacer planos con FreeCad, cosa que no practicaré en la bitácora debido a que lo haré en el proyecto final de la asignatura.
 
-Cómo estas 2 sesiones están en construcción en la wiki e la asignatura, lo único que hice en clase fue atender, ya que los ejemplos eran muy complejos para mí como para seguirlos en vivo. Cuando se actualicen, las completaré como las demás sesiones.
+## L9: Ensamblajes
+Para esta sesión, lo que hice fue seguir el ejemplo en clase y los retos de la wiki, se puede ver mi trabajo a continuación, o también en [este enlace]()
+
+#### Reto 1:
+#### Reto 2:
+
+# Garras y Pinzas: L10 y L11
+Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. Para practicar hice lo siguiente:
+
+#### 
+####
