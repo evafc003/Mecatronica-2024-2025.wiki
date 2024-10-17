@@ -107,8 +107,8 @@ En esta sesión, aprendimos a hacer planos con FreeCad, cosa que no practicaré 
 ## L9: Ensamblajes
 Para esta sesión, lo que hice fue seguir el ejemplo en clase y los retos de la wiki, se puede ver mi trabajo a continuación, o también en [este enlace]()
 
+#### Ejemplo 1:
 #### Reto 1:
-#### Reto 2:
 
 # Garras y Pinzas: L10 y L11
 Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. Para practicar hice lo siguiente:
