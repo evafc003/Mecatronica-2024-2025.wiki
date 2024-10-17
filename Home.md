@@ -2,6 +2,7 @@ Bienvenidos a la wiki de Mecatronica-2024-2025!
 
 En esta wiki, me dedicaré a comentar lo que voy a haciendo para llevar la asignatura de Mecatrónica, del grado en Ingeniería Robótica Software. ¡Espero que os guste!
 
+[TODOS LOS CONTENIDOS DE ESTA WIKI PROVIENEN DE SEGUIR ESTA OTRA WIKI](https://github.com/myTeachingURJC/Mecatronica/wiki/)
 # Primeros pasos: L1, L2 Y L3
 
 Para estos primeros pasos, lo que haré será explicar lo que hice para cada lección poor separado:
@@ -105,13 +106,21 @@ Decidí unirlas en esta bitácora debido a que van muy de la mano y son cortas, 
 En esta sesión, aprendimos a hacer planos con FreeCad, cosa que no practicaré en la bitácora debido a que lo haré en el proyecto final de la asignatura.
 
 ## L9: Ensamblajes
-Para esta sesión, lo que hice fue seguir el ejemplo en clase y los retos de la wiki, se puede ver mi trabajo a continuación, o también en [este enlace]()
+Para esta sesión, lo que hice fue seguir el ejemplo en clase y los retos de la wiki, se puede ver mi trabajo a continuación, o también en [este enlace](https://github.com/evafc003/Mecatronica-2024-2025/tree/main/FreeCad/Ensamblajes)
 
 #### Ejemplo 1:
+
+![ejemplo_1_mover_piezas](https://github.com/user-attachments/assets/95f5ae2c-01e9-4369-8845-bd9234f9deea)
+
+![ejemplo_2_vista explosionada](https://github.com/user-attachments/assets/5ef176eb-6454-4f5f-94eb-554eb694fe9f)
+
 #### Reto 1:
+Vídeo del procedimiento (no me dejaba subirlo porque era muy largo), puedes descargarlo [aquí](https://github.com/evafc003/Mecatronica-2024-2025/blob/main/FreeCad/Ensamblajes/Reto_1/procedimiento_emsamblaje_y_modelo.webm)
+
+Vídeo de la creación de los planos:
+
+[procedimeiento_planos.webm](https://github.com/user-attachments/assets/164d2444-12e4-42d8-81a7-360f232d8fd7)
+
 
 # Garras y Pinzas: L10 y L11
-Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. Para practicar hice lo siguiente:
-
-#### Reto 1 (L10):
-#### Pinza simétrica inventada (L11):
+Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. No las añado en esta bitácora debido a que mi proyecto no necesita pinzas y quería dedicarle más tiempo al proyecto.
