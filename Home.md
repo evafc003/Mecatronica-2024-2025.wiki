@@ -122,5 +122,5 @@ Vídeo de la creación de los planos:
 [procedimeiento_planos.webm](https://github.com/user-attachments/assets/164d2444-12e4-42d8-81a7-360f232d8fd7)
 
 
-# Garras y Pinzas: L10 y L11
-Como bien dice el título, en estas 2 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. No las añado en esta bitácora debido a que mi proyecto no necesita pinzas y quería dedicarle más tiempo al proyecto.
+# Garras y Pinzas: L10, L11 y L12
+Como bien dice el título, en estas 3 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. No las añado en esta bitácora debido a que mi proyecto no necesita pinzas y quería dedicarle más tiempo al proyecto.
