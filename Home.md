@@ -124,3 +124,5 @@ Vídeo de la creación de los planos:
 
 # Garras y Pinzas: L10, L11 y L12
 Como bien dice el título, en estas 3 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. No las añado en esta bitácora debido a que mi proyecto no necesita pinzas y quería dedicarle más tiempo al proyecto.
+
+# L13: PCBs: Placas de circuito impreso
