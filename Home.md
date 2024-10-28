@@ -125,7 +125,7 @@ Vídeo de la creación de los planos:
 # Garras y Pinzas: L10, L11 y L12
 Como bien dice el título, en estas 3 sesiones vimos las garras y las pinzas, y aprendimos a construirlas mediante inspiración de la naturaleza. No las añado en esta bitácora debido a que mi proyecto no necesita pinzas y quería dedicarle más tiempo al proyecto.
 
-# L13: PCBs: Placas de circuito impreso
+# PCBs: Placas de circuito impreso: L13 
 En esta sesión más bien teórica, aprendimos lo que es un polímetro y sus usos, así cómo aprendoimos el diseño de un circuito ara encender un LED, dibujando su esquema y calculando los valores necesarios para ponerlo en marcha.
 
 También vimos toda la información que se puede extraer de una Hoja de datos, en este caso del LED, y, por último, recordamos la ley de Ohm para calcular la resistencia mínima que necesitaríamos para este circuito de ejemplo.
@@ -136,7 +136,7 @@ También descubrimos que hay tablas como ésta para escoger resistencias:
 
 Después de esto, vimos el montaje real de un circuito de las características del ejemplo usando protoboards y los componentes necesarios.
 
-# L14: Tutorial de KiCad
+#  Tutorial de KiCad: L14
 En base a lo visto en la sesión anterior, en esta se aprendió a utilizar KiCad para el diseño de PCBs.
 
 Lo primero que hice fue obviamente instalar la herramienta y, después, seguir el ejemplo de la sesión.
@@ -157,5 +157,5 @@ https://github.com/user-attachments/assets/4926ff9d-135c-47b2-809e-f9e4d38a7bf9
 
 https://github.com/user-attachments/assets/2322f50d-677f-4e32-a012-abcbc2be4848
 
-# L15:
+# : L15
 
