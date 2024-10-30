@@ -157,5 +157,9 @@ https://github.com/user-attachments/assets/4926ff9d-135c-47b2-809e-f9e4d38a7bf9
 
 https://github.com/user-attachments/assets/2322f50d-677f-4e32-a012-abcbc2be4848
 
-# : L15
+# Diseño digital. FPGAS Libres. IceStudio: L15
+En esta sesión, lo que se hizo fue ver la placa Alhambra II, con FPGA, así cómo entender su funcionamiento y uso.
+Para ello, el profesor nos dejó una placa e hicimos ejercicios guiados en clase.
+
+#### FOTOS Y VIDEOS DEL PROCESO
 
